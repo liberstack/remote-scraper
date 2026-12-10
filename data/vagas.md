@@ -29,7 +29,6 @@
 - **Staff Software Engineer, Developer Success** - Twilio - Não informado - https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632
 - **Developer Relations** - Clera - Não informado - https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631
 - **QA Lead, AI Quality Engineering** - Urrly - US$ 125000 - 155000 - https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629
-- **Forward Deployed Engineer (Brisbane)** - Assignar - Não informado - https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623
 - **Infrastructure Engineer** - Maximum Technologies, Inc. - Não informado - https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532
 - **Technical Consultant Business Central Mid Market** - Ramp - US$ 151000 - 231000 - https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530
 - **Technical Consultant S 4HANA Enterprise** - Ramp - US$ 217000 - 220000 - https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529
@@ -56,7 +55,6 @@
 - **Feltsense AI Engineer** - Silver.dev - US$ 60000 - 110000 - https://remoteOK.com/remote-jobs/remote-feltsense-ai-engineer-silver-dev-1137691
 - **Senior Staff Infrastructure & Security Engineer** - CivilGrid - US$ 137318 - 192960 - https://remoteOK.com/remote-jobs/remote-senior-staff-infrastructure-security-engineer-civilgrid-1137687
 - **Software Engineer Infrastructure** - Sodalis, Inc. - US$ 185000 - 215000 - https://remoteOK.com/remote-jobs/remote-software-engineer-infrastructure-sodalis-inc-1137614
-- **Partner Operations Manager** - Mecka - US$ 80000 - 100000 - https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609
 - **Scientific Account Executive** - Adaptyv - Não informado - https://remoteOK.com/remote-jobs/remote-scientific-account-executive-adaptyv-1137608
 - **Senior Software Engineer LATAM** - Wagmo - US$ 100000 - 140000 - https://remoteOK.com/remote-jobs/remote-senior-software-engineer-latam-wagmo-1137572
 - **Solutions Engineer** - Onebrief - US$ 180000 - 220000 - https://remoteOK.com/remote-jobs/remote-solutions-engineer-onebrief-1137568
@@ -68,7 +66,6 @@
 - **Senior Software Engineer II Applied AI** - Wrapbook - Não informado - https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ii-applied-ai-wrapbook-1137527
 - **Principal Product Manager Strategic Initiatives** - Thyme Care - Não informado - https://remoteOK.com/remote-jobs/remote-principal-product-manager-strategic-initiatives-thyme-care-1137510
 - **Principal Software Engineer** - Vytalize Health - Não informado - https://remoteOK.com/remote-jobs/remote-principal-software-engineer-vytalize-health-1137508
-- **Product Engineering Lead** - Tether Operations Limited - Não informado - https://remoteOK.com/remote-jobs/remote-product-engineering-lead-tether-operations-limited-1137478
 - **Software Engineer** - Prenosis - Não informado - https://remoteOK.com/remote-jobs/remote-software-engineer-prenosis-1137427
 - **Technical Product Manager AI Stockbroking App** - Bjak  - Não informado - https://remoteOK.com/remote-jobs/remote-technical-product-manager-ai-stockbroking-app-bjak-1137421
 - **Senior Growth Product Manager AI Native** - Magic Eden - Não informado - https://remoteOK.com/remote-jobs/remote-senior-growth-product-manager-ai-native-magic-eden-1137414
