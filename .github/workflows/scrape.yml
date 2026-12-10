@@ -1,0 +1,46 @@
+name: JobScraper - Roda todo dia
+
+# QUANDO ele vai rodar?
+on:
+  schedule:
+    - cron: "0 12 * * *" # todo dia ao meio-dia, a cada 24h
+  workflow_dispatch: # e também quando você apertar o botão "Run" no GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  rodar-scraper:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Baixa seu código
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      # 2. Instala o Python
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # 3. Instala a lista de compras
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      # 4. Roda o fiscal primeiro, se quebrar ele para aqui
+      - name: Rodar os testes
+        run: pytest test_jobs.py -v
+
+      # 5. Roda o robô de verdade
+      - name: Rodar o scraper
+        run: python main.py
+
+      # 6. Salva o resultado de volta no GitHub
+      - name: Salvar resultado
+        run: |
+          git config --global user.name "bot-scraper"
+          git config --global user.email "bot@bot.com"
+          git add data/
+          git commit -m "Atualizando vagas - rodando automático" || echo "Sem mudança"
+          git push

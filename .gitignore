@@ -1,0 +1,18 @@
+# Python - lixo que o Python cria sozinho
+__pycache__/
+*.pyc
+*.pyo
+
+# Teste - a pastinha que nasce sozinha que você viu
+.pytest_cache/
+.coverage
+
+# Ambiente virtual - é o seu Python local, ninguém precisa dele
+.venv/
+venv/
+
+# Segredo - se um dia você criar .env com chave de API, nunca vai pro GitHub
+.env
+
+# Resultado - o que tá dentro de data/ é gerado toda hora, não precisa mandar pro GitHub
+# Se você QUISER mandar, apaga essa linha
