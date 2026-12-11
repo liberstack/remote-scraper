@@ -1,5 +1,110 @@
 [
   {
+    "titulo": "Senior Security AI Solutions Engineer",
+    "empresa": "The Nielsen Company",
+    "salario": "US$ 95150 - 158510",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+    "tags": "devops"
+  },
+  {
+    "titulo": "Staff Software Engineer - Data Platform & Entity Resolution",
+    "empresa": "6sense",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+    "tags": "programming"
+  },
+  {
+    "titulo": "Enterprise Sales Engineer",
+    "empresa": "Rubrik Job Board",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+    "tags": "sales"
+  },
+  {
+    "titulo": "Technical Support Engineer Contract",
+    "empresa": "CertifyOS",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+    "tags": "customer support, jira, saas, sys admin, python, technical, dev, testing, api, exec, ops, medical, recruiter, engineer, digital nomad"
+  },
+  {
+    "titulo": "Forward Deployed Product Manager New Verticals",
+    "empresa": "Midstream Health",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+    "tags": "product manager, exec, sys admin, dev, travel, finance, c, senior, ops, medical, engineer, digital nomad"
+  },
+  {
+    "titulo": "Product Solutions Engineer",
+    "empresa": "Oscilar",
+    "salario": "US$ 481300 - 574300",
+    "link": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+    "tags": "programming"
+  },
+  {
+    "titulo": "Senior Platform Engineer, Postgres Branching",
+    "empresa": "ClickHouse",
+    "salario": "US$ 170000 - 250000",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822",
+    "tags": "programming"
+  },
+  {
+    "titulo": "Senior Detection Engineer",
+    "empresa": "Graylog",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+    "tags": "programming"
+  },
+  {
+    "titulo": "Senior Product Engineer",
+    "empresa": "Shortcut",
+    "salario": "US$ 150000 - 195000",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+    "tags": "programming"
+  },
+  {
+    "titulo": "AI Research Engineer (Multi-Modal Agents)",
+    "empresa": "Tether Operations Limited",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
+    "tags": "programming"
+  },
+  {
+    "titulo": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+    "empresa": "Coconut",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+    "tags": "dev, exec, technical, customer support, testing, marketing, web dev, video, api, microsoft, excel, sales, medical, recruiter, full time, digital nomad"
+  },
+  {
+    "titulo": "Core Systems Automation Engineer",
+    "empresa": "Intermedia",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+    "tags": "devops"
+  },
+  {
+    "titulo": "Staff Customer Engineer",
+    "empresa": "Collibra",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+    "tags": "programming"
+  },
+  {
+    "titulo": "System Engineering Manager, Strategics - FSI - UK",
+    "empresa": "Everpure",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+    "tags": "sales"
+  },
+  {
+    "titulo": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+    "empresa": "Everpure",
+    "salario": "Não informado",
+    "link": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+    "tags": "sales"
+  },
+  {
     "titulo": "Associate Director of Clinical Product Strategy",
     "empresa": "Ro",
     "salario": "Não informado",
@@ -105,34 +210,6 @@
     "tags": "saas, sys admin, consulting, exec, customer support, marketing, travel, finance, c, senior, ops, sales, medical, engineer"
   },
   {
-    "titulo": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-    "empresa": "Grafana Labs",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-    "empresa": "Grafana Labs",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Staff Integration Engineer",
-    "empresa": "ÅURA",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Senior Integration Engineer",
-    "empresa": "ÅURA",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-    "tags": "devops"
-  },
-  {
     "titulo": "Senior Security Engineer AI and Cloud",
     "empresa": "SimSpace Corporation",
     "salario": "US$ 110000 - 170000",
@@ -145,62 +222,6 @@
     "salario": "Não informado",
     "link": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
     "tags": "dev, design, c sharp, react, redis, front end, education, full stack, docker, technical, customer support, testing, marketing, web dev, quality assurance, finance, c, git, typescript, api, microsoft, exec, ops, excel, stats, medical, engineer, recruiter, backend, digital nomad"
-  },
-  {
-    "titulo": "Quality Assurance Engineer (Enterprise Solutions)",
-    "empresa": "CFRA Research",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Staff DevOps Engineer",
-    "empresa": "ProphetX",
-    "salario": "US$ 180000 - 220000",
-    "link": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
-    "tags": "programming"
-  },
-  {
-    "titulo": "Implementation Engineer - Contract",
-    "empresa": "Intermedia",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
-    "tags": "programming"
-  },
-  {
-    "titulo": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-    "empresa": "GitLab",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-    "empresa": "GitLab",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
-    "tags": "devops"
-  },
-  {
-    "titulo": "Staff Software Engineer, Developer Success",
-    "empresa": "Twilio",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
-    "tags": "programming"
-  },
-  {
-    "titulo": "Developer Relations",
-    "empresa": "Clera",
-    "salario": "Não informado",
-    "link": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
-    "tags": "dev, technical, education, cloud, content writing, digital nomad"
-  },
-  {
-    "titulo": "QA Lead, AI Quality Engineering",
-    "empresa": "Urrly",
-    "salario": "US$ 125000 - 155000",
-    "link": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-    "tags": "devops"
   },
   {
     "titulo": "Infrastructure Engineer",
@@ -242,7 +263,7 @@
     "empresa": "Lemon.io",
     "salario": "US$ 50000 - 140000",
     "link": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-    "tags": "engineer, dev, full time, python, git, architecture, sql, mongo, remote, remote work, apache"
+    "tags": "dev, engineer, full time, python, git, sql, architecture, mongo, apache, remote, remote work"
   },
   {
     "titulo": "Senior Software Developer",

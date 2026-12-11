@@ -1,5 +1,20 @@
 # Vagas RemoteOK
 
+- **Senior Security AI Solutions Engineer** - The Nielsen Company - US$ 95150 - 158510 - https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844
+- **Staff Software Engineer - Data Platform & Entity Resolution** - 6sense - Não informado - https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839
+- **Enterprise Sales Engineer** - Rubrik Job Board - Não informado - https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838
+- **Technical Support Engineer Contract** - CertifyOS - Não informado - https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829
+- **Forward Deployed Product Manager New Verticals** - Midstream Health - Não informado - https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826
+- **Product Solutions Engineer** - Oscilar - US$ 481300 - 574300 - https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825
+- **Senior Platform Engineer, Postgres Branching** - ClickHouse - US$ 170000 - 250000 - https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822
+- **Senior Detection Engineer** - Graylog - Não informado - https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820
+- **Senior Product Engineer** - Shortcut - US$ 150000 - 195000 - https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819
+- **AI Research Engineer (Multi-Modal Agents)** - Tether Operations Limited - Não informado - https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
+- **ðï¸Affiliate Manager Sales Manager Job Code 179582160868857** - Coconut - Não informado - https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807
+- **Core Systems Automation Engineer** - Intermedia - Não informado - https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803
+- **Staff Customer Engineer** - Collibra - Não informado - https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799
+- **System Engineering Manager, Strategics - FSI - UK** - Everpure - Não informado - https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797
+- **Senior Pre-Sales Systems Engineer, Commercial - Richmond** - Everpure - Não informado - https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796
 - **Associate Director of Clinical Product Strategy** - Ro - Não informado - https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772
 - **Entry Level Market Specialist ( Full Training Provide** - HILLSIDE ASSETS LIMITED - US$ 50000 - 70000 - https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770
 - **Platform Software Engineer - Staff/Principal** - Seeq - Não informado - https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762
@@ -15,20 +30,8 @@
 - **Full Stack Java Engineer** - Miratech - Não informado - https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728
 - **Senior Solution Engineer, Healthcare & Life Science** - Snowflake - US$ 165000 - 216562 - https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726
 - **Client Executive** - Clarium - Não informado - https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717
-- **Senior Software Engineer - Databases SRE | Gemany | Remote** - Grafana Labs - Não informado - https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691
-- **Senior Software Engineer - Databases SRE | Sweden | Remote** - Grafana Labs - Não informado - https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690
-- **Staff Integration Engineer** - ÅURA - Não informado - https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685
-- **Senior Integration Engineer** - ÅURA - Não informado - https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684
 - **Senior Security Engineer AI and Cloud** - SimSpace Corporation - US$ 110000 - 170000 - https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681
 - **Software Engineer** - BHG Financial - Não informado - https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680
-- **Quality Assurance Engineer (Enterprise Solutions)** - CFRA Research - Não informado - https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679
-- **Staff DevOps Engineer** - ProphetX - US$ 180000 - 220000 - https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675
-- **Implementation Engineer - Contract** - Intermedia - Não informado - https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670
-- **Senior Staff SRE, Architecture Engineering: Hosted Runners** - GitLab - Não informado - https://remoteOK.com/remote-jobs/remote-senior-staff-sre-architecture-engineering-hosted-runners-gitlab-1138642
-- **Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)** - GitLab - Não informado - https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641
-- **Staff Software Engineer, Developer Success** - Twilio - Não informado - https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632
-- **Developer Relations** - Clera - Não informado - https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631
-- **QA Lead, AI Quality Engineering** - Urrly - US$ 125000 - 155000 - https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629
 - **Infrastructure Engineer** - Maximum Technologies, Inc. - Não informado - https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532
 - **Technical Consultant Business Central Mid Market** - Ramp - US$ 151000 - 231000 - https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530
 - **Technical Consultant S 4HANA Enterprise** - Ramp - US$ 217000 - 220000 - https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529
