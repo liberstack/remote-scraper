@@ -1,5 +1,7 @@
 # Vagas RemoteOK
 
+- **Director, Production Engineering** - Tailscale - Não informado - https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861
+- **Senior Design Engineer** - Coder Technologies Inc. - US$ 165000 - 178000 - https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851
 - **Senior Security AI Solutions Engineer** - The Nielsen Company - US$ 95150 - 158510 - https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844
 - **Staff Software Engineer - Data Platform & Entity Resolution** - 6sense - Não informado - https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839
 - **Enterprise Sales Engineer** - Rubrik Job Board - Não informado - https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838
@@ -25,8 +27,6 @@
 - **Strategic Solutions Engineer, East** - Glean - Não informado - https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745
 - **Architect, Software Engineering** - Twilio - Não informado - https://remoteOK.com/remote-jobs/remote-architect-software-engineering-twilio-1138742
 - **Staff, Software Engineer (L4)** - Twilio - Não informado - https://remoteOK.com/remote-jobs/remote-staff-software-engineer-l4-twilio-1138740
-- **Senior Solutions Engineer, Acquisition | West Coast | Remote** - Grafana Labs - Não informado - https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739
-- **System Engineering Manager, Commercial** - Everpure - Não informado - https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736
 - **Full Stack Java Engineer** - Miratech - Não informado - https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728
 - **Senior Solution Engineer, Healthcare & Life Science** - Snowflake - US$ 165000 - 216562 - https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726
 - **Client Executive** - Clarium - Não informado - https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717
